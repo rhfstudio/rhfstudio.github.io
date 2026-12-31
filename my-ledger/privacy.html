@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Ledger: Privacy Policy</title>
+<meta name="description" content="What My Ledger keeps, what leaves your phone and why.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div class="page" lang="en">
+<header class="wrap bar"><a class="brand" href="index.html"><img src="icon.svg" alt="">My Ledger</a><div class="end"><nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="privacy.html" class="on" aria-current="page">Privacy</a></nav><div class="tools"><a href="privacy-bn.html" lang="bn">বাংলা</a><button type="button" id="theme" aria-label="Switch light or dark theme"><svg class="moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><svg class="sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2.500M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300 7 7M17 17l1.700 1.700M18.700 5.300 17 7M7 17l-1.700 1.700"/></svg></button></div></div></header>
+<main class="wrap">
+<div class="title"><h1>Privacy Policy</h1>
+<p>Developer: RHF Studio. Effective date: 31 December 2026.</p>
+<p>My Ledger is an app for recording your own income, expenses and budgets. This policy says what it keeps, what leaves your phone and why.</p></div>
+<div class="doc">
+<nav class="card toc" aria-label="On this page"><a href="#records">Your records</a><a href="#ads">Ads</a><a href="#remove-ads">Removing ads</a><a href="#permissions">Permissions</a><a href="#passcode">Passcode</a><a href="#backups">Backups</a><a href="#deleting">Deleting data</a><a href="#children">Children</a><a href="#changes">Changes</a><a href="#contact">Contact</a></nav>
+<div class="parts"><section class="card part" id="records"><h2>Your records stay on your phone</h2><p>Accounts, transactions, budgets, notes, receipt photos and settings are kept in the app's private storage on your phone. There is no account to create, no server of ours and no sync. We cannot see your records. The app is not included in Android's cloud backup.</p></section><section class="card part" id="ads"><h2>Ads</h2><p>The free app shows ads from Google AdMob. To show and measure ads and to prevent fraud, Google's ad software collects and shares information about your phone and your use of the app:</p><ul><li>the Android advertising ID and similar device identifiers</li><li>your IP address, which can show your approximate location</li><li>how you interact with the app and its ads, such as app launches and taps</li><li>diagnostic information, such as crash logs and performance</li></ul><p>Your accounts, transactions, budgets and receipts are never given to the ad software. This data is encrypted while it is sent. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p><p>In the European Economic Area, the United Kingdom and other places that require it, the app asks for your consent first, and you can change your choice in the app under "Ad privacy choices". You can also reset or delete your advertising ID in your phone's Android settings.</p></section><section class="card part" id="remove-ads"><h2>Removing ads</h2><p>"Remove ads" is a one-time purchase handled by Google Play. We do not receive your card or payment details. After you remove ads, the app no longer starts the ad software.</p></section><section class="card part" id="permissions"><h2>What the app asks your phone for</h2><ul><li><b>Internet:</b> only for ads and purchases.</li><li><b>Notifications and restart signal:</b> to show your reminders and bring them back after the phone restarts.</li><li><b>Fingerprint or face unlock:</b> only to open the app. The phone does the check; the app never sees your biometrics.</li><li><b>Photos:</b> only a photo you choose to add as a receipt. It stays in the app.</li></ul></section><section class="card part" id="passcode"><h2>Passcode</h2><p>Only a salted hash of the passcode is stored, never the passcode itself. A forgotten passcode cannot be recovered.</p></section><section class="card part" id="backups"><h2>Backups and exports</h2><p>A backup or export is a file you choose to create and share. It is not encrypted, so keep it somewhere safe. Once you give it to another app or service, that service's policy applies.</p></section><section class="card part" id="deleting"><h2>Keeping and deleting data</h2><p>Your records stay until you delete them. "Delete all data" in Backup and data removes every account, transaction and setting; your passcode stays. Uninstalling the app removes everything. We hold no copy. Data collected by Google's ad software is kept under Google's policies.</p></section><section class="card part" id="children"><h2>Children</h2><p>My Ledger is meant for adults and is not directed at children.</p></section><section class="card part" id="changes"><h2>Changes</h2><p>If this policy changes, the new version will be posted on this page with a new effective date.</p></section><section class="card part" id="contact"><h2>Contact</h2><p>Questions about privacy: <a href="mailto:support.rhfstudio@gmail.com">support.rhfstudio@gmail.com</a></p></section></div>
+</div>
+</main>
+<footer class="wrap"><div class="foot"><span>© 2026 <a href="../">RHF Studio</a></span><span><a href="privacy.html">Privacy policy</a></span><span>Contact: <a href="mailto:support.rhfstudio@gmail.com">support.rhfstudio@gmail.com</a></span></div></footer>
+</div>
+<script>document.getElementById('theme').addEventListener('click',function(){
+var r=document.documentElement;
+var dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+r.dataset.theme=dark?'light':'dark';
+try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}
+});
+var look=document.querySelector('.look');
+if(look){
+look.classList.add('live');
+var tabs=look.querySelectorAll('.tabs button'),shots=look.querySelectorAll('.shots li');
+tabs.forEach(function(tab,i){tab.addEventListener('click',function(){
+tabs.forEach(function(other,n){
+other.setAttribute('aria-pressed',n===i?'true':'false');
+shots[n].classList.toggle('on',n===i);
+});
+});});
+}</script>
+</body>
+</html>

@@ -3,46 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>My Ledger: income, expenses and budgets</title>
-<meta name="description" content="Record income and expenses, set budgets and read clear reports. Your records stay on your phone.">
-<link rel="icon" href="icon.svg">
+<title>RHF Studio</title>
+<meta name="description" content="Small, simple apps for everyday life.">
+<link rel="icon" href="my-ledger/icon.svg">
 <link rel="stylesheet" href="style.css">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
 <div class="page" lang="en">
-<header class="wrap bar"><a class="brand" href="index.html"><img src="icon.svg" alt="">My Ledger</a><div class="end"><nav class="nav" aria-label="Main"><a href="index.html" class="on" aria-current="page">Home</a><a href="privacy.html">Privacy</a></nav><div class="tools"><a href="index-bn.html" lang="bn">বাংলা</a><button type="button" id="theme" aria-label="Switch light or dark theme"><svg class="moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><svg class="sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2.500M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300 7 7M17 17l1.700 1.700M18.700 5.300 17 7M7 17l-1.700 1.700"/></svg></button></div></div></header>
-<main>
-<section class="wrap hero">
-<div class="copy">
-<span class="pill">Coming soon to Google Play</span>
-<h1>Know where your money goes</h1>
-<p class="lead">Write down what comes in and what goes out, set budgets and read clear reports. Your records stay on your phone.</p>
-<ul class="facts"><li>No account needed</li><li>Works offline</li><li>English and বাংলা</li></ul>
-<a class="button" href="#features">See what it does</a>
-</div>
-<div class="phones">
-<img class="phone" src="screens/1-transactions.jpg" width="540" height="960" alt="Transactions screen with income, expense and balance">
-<img class="phone" src="screens/3-budget.jpg" width="540" height="960" alt="Budget screen with what is left in each category">
-</div>
-</section>
-<section class="wrap section" id="features">
-<div class="head"><h2>Everything for daily money</h2><p>Simple enough for every day, detailed enough for the month end.</p></div>
-<div class="grid"><div class="card feature"><span class="badge" style="--tint:var(--primary)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4z"/><path d="m13.5 6.5 4 4"/></svg></span><h3>Quick daily entries</h3><p>Income, expenses and transfers with a built-in calculator. Add tags, notes and receipt photos.</p></div><div class="card feature"><span class="badge" style="--tint:var(--violet)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9V3z"/><path d="M16 3.9A9 9 0 0 1 20.1 8H16V3.9z"/></svg></span><h3>Budgets that warn you</h3><p>Set a monthly budget for each category and see what is left, close to the limit or over.</p></div><div class="card feature"><span class="badge" style="--tint:var(--transfer)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6v18h12V7l-4-4z"/><path d="M14 3v4h4"/><path d="M12 11v6m-2.5-2.5L12 17l2.5-2.5"/></svg></span><h3>Reports you can share</h3><p>Budget vs actual, yearly, category, account and tag reports, exported as PDF, Excel or CSV.</p></div><div class="card feature"><span class="badge" style="--tint:var(--expense)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><h3>Private by design</h3><p>No account and no sign-in. Lock the app with a passcode or fingerprint and hide amounts.</p></div><div class="card feature"><span class="badge" style="--tint:var(--income)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15"/><path d="M4 20v-5h5"/></svg></span><h3>Backup and import</h3><p>Keep a backup file of your own, and bring older records in from CSV or Excel.</p></div><div class="card feature"><span class="badge" style="--tint:var(--warning)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.4 4 5.600 4 9s-1.4 6.600-4 9c-2.600-2.400-4-5.600-4-9s1.400-6.600 4-9z"/></svg></span><h3>Yours to read</h3><p>English and বাংলা, light and dark, many currencies and home screen widgets.</p></div></div>
-</section>
-<section class="wrap section">
-<div class="head"><h2>A look inside</h2><p>The figures shown are sample data.</p></div>
-<div class="look">
-<div class="tabs" role="group" aria-label="Choose a screen"><button type="button" aria-pressed="true">Month</button><button type="button" aria-pressed="false">Stats</button><button type="button" aria-pressed="false">Budget</button><button type="button" aria-pressed="false">Report</button></div>
-<ul class="shots"><li class="on"><img class="phone" src="screens/1-transactions.jpg" width="540" height="960" alt="My Ledger screen: Your month at a glance"><span class="cap">Your month at a glance</span><span class="about">Income, expense and balance, then every entry by day.</span></li><li><img class="phone" src="screens/2-statistics.jpg" width="540" height="960" alt="My Ledger screen: See where it goes"><span class="cap">See where it goes</span><span class="about">A chart of your spending by category.</span></li><li><img class="phone" src="screens/3-budget.jpg" width="540" height="960" alt="My Ledger screen: Stay within budget"><span class="cap">Stay within budget</span><span class="about">What is left in each category, and what is near the limit.</span></li><li><img class="phone" src="screens/5-budget-report.jpg" width="540" height="960" alt="My Ledger screen: Budget vs actual"><span class="cap">Budget vs actual</span><span class="about">Every category side by side, ready to export.</span></li></ul>
-</div>
-</section>
-<section class="wrap section">
-<div class="card strip"><div><h2>Your records stay yours</h2><p>My Ledger is free and shows ads. A one-time purchase removes them. The internet is used only for ads and purchases, and your money records are never sent.</p></div>
-<a class="button" href="privacy.html">Read the privacy policy</a></div>
-</section>
+<header class="wrap bar"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">RHF</span>RHF Studio</a>
+<div class="tools"><a href="index-bn.html" lang="bn">বাংলা</a>
+<button type="button" id="theme" aria-label="Switch light or dark theme"><svg class="moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><svg class="sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2.500M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300 7 7M17 17l1.700 1.700M18.700 5.300 17 7M7 17l-1.700 1.700"/></svg></button></div></header>
+<main class="wrap">
+<div class="title"><h1>RHF Studio</h1><p>Small, simple apps for everyday life.</p></div>
+<div class="head"><h2>Our apps</h2></div>
+<ul class="apps">
+<li class="card app"><img src="my-ledger/icon.svg" alt="">
+<h3>My Ledger</h3><p>Income, expenses and budgets, kept on your phone.</p><span class="pill">Coming soon to Google Play</span>
+<div class="links"><a class="button" href="my-ledger/index.html">Visit My Ledger</a>
+<a href="my-ledger/privacy.html">Privacy policy</a></div></li>
+</ul>
 </main>
-<footer class="wrap"><div class="foot"><span>© 2026 RHF Studio</span><span><a href="privacy.html">Privacy policy</a></span><span>Contact: <a href="mailto:support.rhfstudio@gmail.com">support.rhfstudio@gmail.com</a></span></div></footer>
+<footer class="wrap"><div class="foot"><span>© 2026 RHF Studio</span><span>Contact: <a href="mailto:support.rhfstudio@gmail.com">support.rhfstudio@gmail.com</a></span></div></footer>
 </div>
 <script>document.getElementById('theme').addEventListener('click',function(){
 var r=document.documentElement;
