@@ -11,7 +11,7 @@
 </head>
 <body>
 <div class="page" lang="en">
-<header class="wrap bar"><a class="brand" href="index.html"><img src="icon.svg" alt="">My Ledger</a><div class="end"><nav class="nav" aria-label="Main"><a href="index.html" class="on" aria-current="page">Home</a><a href="privacy.html">Privacy</a></nav><div class="tools"><a href="index-bn.html" lang="bn">বাংলা</a><button type="button" id="theme" aria-label="Switch light or dark theme"><svg class="moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><svg class="sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2.500M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300 7 7M17 17l1.700 1.700M18.700 5.300 17 7M7 17l-1.700 1.700"/></svg></button></div></div></header>
+<header class="wrap bar"><a class="brand" href="index.html"><img src="icon.svg" alt="">My Ledger</a><div class="end"><nav class="nav" aria-label="Main"><a href="index.html" class="on" aria-current="page">Home</a><a href="guide.html">Guide</a><a href="privacy.html">Privacy</a></nav><div class="tools"><a href="index-bn.html" lang="bn">বাংলা</a><button type="button" id="theme" aria-label="Switch light or dark theme"><svg class="moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><svg class="sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2.500M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300 7 7M17 17l1.700 1.700M18.700 5.300 17 7M7 17l-1.700 1.700"/></svg></button></div></div></header>
 <main>
 <section class="wrap hero">
 <div class="copy">
@@ -37,6 +37,11 @@
 <ul class="shots"><li class="on"><img class="phone" src="screens/1-transactions.jpg" width="540" height="960" alt="My Ledger screen: Your month at a glance"><span class="cap">Your month at a glance</span><span class="about">Income, expense and balance, then every entry by day.</span></li><li><img class="phone" src="screens/2-statistics.jpg" width="540" height="960" alt="My Ledger screen: See where it goes"><span class="cap">See where it goes</span><span class="about">A chart of your spending by category.</span></li><li><img class="phone" src="screens/3-budget.jpg" width="540" height="960" alt="My Ledger screen: Stay within budget"><span class="cap">Stay within budget</span><span class="about">What is left in each category, and what is near the limit.</span></li><li><img class="phone" src="screens/5-budget-report.jpg" width="540" height="960" alt="My Ledger screen: Budget vs actual"><span class="cap">Budget vs actual</span><span class="about">Every category side by side, ready to export.</span></li></ul>
 </div>
 </section>
+<section class="wrap section" id="how">
+<div class="head"><h2>See how it works</h2><p>Short videos, about a minute each.</p></div>
+<ul class="teaser"><li><a class="player" href="https://www.youtube.com/shorts/fHJK9wc6xMo" data-video="fHJK9wc6xMo" data-title="Getting started" aria-label="Play video: Getting started"><img src="guide/part-1.jpg" width="540" height="960" loading="lazy" alt=""><span class="play"></span></a><div class="info"><span class="kicker">Part 1</span><h3>Getting started</h3><p>Set up and add your accounts.</p><a class="watch" href="https://www.youtube.com/shorts/fHJK9wc6xMo" target="_blank" rel="noopener">Watch on YouTube</a></div></li><li><a class="player" href="https://www.youtube.com/shorts/5P-OUqHrLXE" data-video="5P-OUqHrLXE" data-title="Expense, income and transfer" aria-label="Play video: Expense, income and transfer"><img src="guide/part-2.jpg" width="540" height="960" loading="lazy" alt=""><span class="play"></span></a><div class="info"><span class="kicker">Part 2</span><h3>Daily money</h3><p>Record your daily money.</p><a class="watch" href="https://www.youtube.com/shorts/5P-OUqHrLXE" target="_blank" rel="noopener">Watch on YouTube</a></div></li><li><a class="player" href="https://www.youtube.com/shorts/9A4mOw664b4" data-video="9A4mOw664b4" data-title="Categories and tags" aria-label="Play video: Categories and tags"><img src="guide/part-3.jpg" width="540" height="960" loading="lazy" alt=""><span class="play"></span></a><div class="info"><span class="kicker">Part 3</span><h3>Categories and tags</h3><p>Sort and label your spending.</p><a class="watch" href="https://www.youtube.com/shorts/9A4mOw664b4" target="_blank" rel="noopener">Watch on YouTube</a></div></li></ul>
+<div class="center"><a class="button" href="guide.html">All guides</a></div>
+</section>
 <section class="wrap section">
 <div class="card strip"><div><h2>Your records stay yours</h2><p>My Ledger is free and shows ads. A one-time purchase removes them. The internet is used only for ads and purchases, and your money records are never sent.</p></div>
 <a class="button" href="privacy.html">Read the privacy policy</a></div>
@@ -60,6 +65,23 @@ other.setAttribute('aria-pressed',n===i?'true':'false');
 shots[n].classList.toggle('on',n===i);
 });
 });});
-}</script>
+}
+document.querySelectorAll('a.player').forEach(function(link){link.addEventListener('click',function(e){
+if(e.button||e.metaKey||e.ctrlKey||e.shiftKey)return;
+e.preventDefault();
+var row=link.closest('.teaser li');
+if(row)row.classList.add('playing');
+var frame=document.createElement('iframe');
+frame.src='https://www.youtube-nocookie.com/embed/'+link.dataset.video+'?autoplay=1&playsinline=1&rel=0';
+frame.title=link.dataset.title;
+frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+frame.allowFullscreen=true;
+frame.referrerPolicy='strict-origin-when-cross-origin';
+var box=document.createElement('div');
+box.className='player';
+box.appendChild(frame);
+link.replaceWith(box);
+frame.focus();
+});});</script>
 </body>
 </html>
